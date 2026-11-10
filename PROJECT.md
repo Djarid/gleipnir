@@ -80,7 +80,8 @@ depth lives beside the code, as in `src/gleipnir/engine/DESIGN.md` and
 
 - `.gleipnir/` is the project's own framework config and record surface: the agent
   roster, skills, goals, decisions (`.gleipnir/decisions/`), plans (`.gleipnir/plans/`)
-  and the TIER MODEL. Start at `.gleipnir/AGENTS.md`.
+  and the four-tier trust model (tiers, writers and authority, tabulated in
+  `docs/architecture.md`). Start at `.gleipnir/AGENTS.md`.
 - `.hierax/` is the agent harness's config and session surface (`.hierax/agents/`,
   `.hierax/args/`, `.hierax/plans/`, `.hierax/run/`). It is operator-owned, it is **not**
   a project record surface, and an agent never edits it.
